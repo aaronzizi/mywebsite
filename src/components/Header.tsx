@@ -9,7 +9,7 @@ const Header = () => {
   const location = useLocation();
 
   const navItems = [
-    { label: "Accueil", path: "/" },
+    { label: "Accueils", path: "/" },
     { label: "Mon Parcours", path: "/parcours" },
     { label: "L'Ostéopathie", path: "/osteopathie" },
     { label: "Votre Séance", path: "/seance" },
