@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Euro, CreditCard, Banknote, Shield, CheckCircle2, ArrowRight } from "lucide-react";
+import { CreditCard, Banknote, Shield, CheckCircle2, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Seo from "@/components/Seo";
 
@@ -14,8 +14,8 @@ const Tarifs = () => {
   return (
     <div className="min-h-screen">
       <Seo
-        title="Aaron Zitoun | Tarifs et remboursement — Ostéopathie Pantin"
-        description="Honoraires des consultations, moyens de paiement et prise en charge par les mutuelles."
+        title="Aaron Zitoun | Mutuelle et remboursement — Ostéopathie Pantin"
+        description="Moyens de paiement et prise en charge par les mutuelles."
         path="/tarifs"
       />
       {/* Hero Section */}
@@ -23,51 +23,21 @@ const Tarifs = () => {
         <div className="container-custom">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Honoraires et Remboursement
+              Remboursement
               <br />
-              <span className="text-primary">de votre consultation</span>
+              <span className="text-primary">par votre mutuelle</span>
             </h1>
             <p className="text-xl text-muted-foreground">
-              Transparence totale sur les tarifs et les possibilités de prise en charge
+              Moyens de paiement et possibilités de prise en charge
             </p>
           </div>
         </div>
       </section>
 
-      {/* Tarifs Section */}
+      {/* Paiement Section */}
       <section className="section-padding bg-background">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Tarifs des Consultations</h2>
-            
-            <div className="grid md:grid-cols-2 gap-8 mb-12">
-              <Card className="border-2 border-primary">
-                <CardContent className="p-8 text-center">
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                    <Euro className="h-8 w-8 text-primary" />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-2">Adulte</h3>
-                  <div className="text-5xl font-bold text-primary mb-4">65€</div>
-                  <p className="text-muted-foreground">
-                    Consultation complète de 45 minutes
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="border-2 border-accent">
-                <CardContent className="p-8 text-center">
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent/10 mb-6">
-                    <Euro className="h-8 w-8 text-accent" />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-2">Nourrisson / Enfant</h3>
-                  <div className="text-5xl font-bold text-accent mb-4">60€</div>
-                  <p className="text-muted-foreground">
-                    Consultation adaptée aux plus jeunes
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-
             <Card className="bg-secondary/30 border-none">
               <CardContent className="p-8">
                 <h3 className="font-semibold text-lg mb-4 flex items-center gap-2">
@@ -236,7 +206,7 @@ const Tarifs = () => {
       {/* CTA Section */}
       <section className="section-padding bg-gradient-to-r from-primary to-primary/80 text-white">
         <div className="container-custom text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">Une question sur les tarifs ?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-6">Une question sur votre mutuelle ?</h2>
           <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
             N'hésitez pas à me contacter pour toute information complémentaire
           </p>

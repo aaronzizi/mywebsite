@@ -10,32 +10,32 @@ All colors MUST be HSL.
   :root {
     /* Base colors - luminous whites and grays */
     --background: 0 0% 100%;
-    --foreground: 220 13% 26%;
+    --foreground: 0 0% 0%;
 
     /* Card */
     --card: 0 0% 100%;
-    --card-foreground: 220 13% 26%;
+    --card-foreground: 0 0% 0%;
 
     /* Popover */
     --popover: 0 0% 100%;
-    --popover-foreground: 220 13% 26%;
+    --popover-foreground: 0 0% 0%;
 
-    /* Primary - Calming teal */
-    --primary: 178 48% 34%;
+    /* Primary - Blue #080990 (secondaire #060A9F) */
+    --primary: 240 90% 30%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 178 45% 75%;
+    --primary-light: 240 85% 78%;
 
     /* Secondary - Light sage */
-    --secondary: 178 25% 95%;
-    --secondary-foreground: 178 48% 34%;
+    --secondary: 240 40% 96%;
+    --secondary-foreground: 240 90% 30%;
 
     /* Muted */
     --muted: 210 20% 96%;
-    --muted-foreground: 220 13% 46%;
+    --muted-foreground: 0 0% 0%;
 
     /* Accent - Warm gold/sand */
     --accent: 42 47% 61%;
-    --accent-foreground: 220 13% 26%;
+    --accent-foreground: 0 0% 0%;
     --accent-light: 42 60% 85%;
 
     /* Destructive */
@@ -45,14 +45,14 @@ All colors MUST be HSL.
     /* Border & Input */
     --border: 220 13% 91%;
     --input: 220 13% 91%;
-    --ring: 178 48% 34%;
+    --ring: 240 90% 30%;
 
     /* Radius */
     --radius: 0.75rem;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(178 48% 34%), hsl(178 45% 45%));
-    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(178 25% 98%));
+    --gradient-primary: linear-gradient(135deg, hsl(240 90% 30%), hsl(238 93% 32%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(240 40% 98%));
     --gradient-accent: linear-gradient(135deg, hsl(42 60% 75%), hsl(42 47% 61%));
 
     /* Shadows */

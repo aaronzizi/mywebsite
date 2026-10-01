@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowRight, GraduationCap, Heart, Target, Award } from "lucide-react";
 import { Link } from "react-router-dom";
-import aaronPhoto from "@/assets/aaron-zitoun.png";
+import aaronPhoto from "@/assets/aaron-zitoun.jpg";
 import treatmentHands from "@/assets/treatment-hands.jpg";
 import Seo from "@/components/Seo";
 const Parcours = () => {
@@ -46,7 +46,7 @@ const Parcours = () => {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div className="relative">
-              <img src={aaronPhoto} alt="Aaron Zitoun, ostéopathe diplômé D.O. à Pantin" className="rounded-2xl w-[80%] h-auto mx-auto" />
+              <img src={aaronPhoto} alt="Aaron Zitoun, ostéopathe diplômé D.O. à Pantin" className="rounded-2xl w-[80%] aspect-[4/5] object-cover object-top mx-auto" />
               
             </div>
             <div className="space-y-6">

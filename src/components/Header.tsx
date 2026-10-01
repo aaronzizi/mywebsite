@@ -9,11 +9,11 @@ const Header = () => {
   const location = useLocation();
 
   const navItems = [
-    { label: "Accueils", path: "/" },
+    { label: "Accueil", path: "/" },
     { label: "Mon Parcours", path: "/parcours" },
     { label: "L'Ostéopathie", path: "/osteopathie" },
     { label: "Votre Séance", path: "/seance" },
-    { label: "Tarifs & Mutuelle", path: "/tarifs" },
+    { label: "Mutuelle", path: "/tarifs" },
     { label: "FAQ", path: "/faq" },
     { label: "Contact", path: "/contact" },
   ];

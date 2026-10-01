@@ -1,18 +1,35 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Baby, Heart, CreditCard, Euro, Users, Dumbbell, Clock, Star } from "lucide-react";
+import { ArrowRight, Baby, Heart, Users, Dumbbell, Clock, Star } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import heroCabinet from "@/assets/photo-cabinet.jpg";
-import aaronPhoto from "@/assets/aaron-zitoun.png";
+import cabinet2 from "@/assets/cabinet-2.jpg";
+import cabinet3 from "@/assets/cabinet-3.jpg";
+import cabinet4 from "@/assets/cabinet-4.jpg";
+import cabinet5 from "@/assets/cabinet-5.jpg";
+import cabinet6 from "@/assets/cabinet-6.jpg";
+import cabinet7 from "@/assets/cabinet-7.jpg";
+import aaronPhoto from "@/assets/aaron-zitoun.jpg";
 import pregnantWoman from "@/assets/pregnant-woman.jpg";
 import baby from "@/assets/baby.jpg";
 import athlete from "@/assets/athlete.jpg";
 import senior from "@/assets/senior.jpg";
 import Seo from "@/components/Seo";
 import googleLogo from "@/assets/logo-google.png";
+
+// Images du carrousel de l'accueil : ajouter les suivantes ici.
+const heroImages = [
+  { src: heroCabinet, alt: "Cabinet d'ostéopathie moderne et accueillant à Pantin" },
+  { src: cabinet2, alt: "Porte de la salle de soin d'Aaron Zitoun" },
+  { src: cabinet3, alt: "Salle de soin avec table de consultation et tableau coloré" },
+  { src: cabinet4, alt: "Bureau et table de consultation du cabinet" },
+  { src: cabinet5, alt: "Table de consultation du cabinet d'ostéopathie" },
+  { src: cabinet6, alt: "Bureau d'Aaron Zitoun avec modèle de colonne vertébrale" },
+  { src: cabinet7, alt: "Accueil du cabinet et porte de la salle de soin" },
+];
 
 const Home = () => {
   const [api, setApi] = useState<CarouselApi>();
@@ -172,11 +189,20 @@ const Home = () => {
               </p>
             </div>
             <div className="relative">
-              <img
-                src={heroCabinet}
-                alt="Cabinet d'ostéopathie moderne et accueillant à Pantin"
-                className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
-              />
+              <Carousel opts={{ loop: true }} plugins={[Autoplay({ delay: 4000 })]}>
+                <CarouselContent>
+                  {heroImages.map((img) => (
+                    <CarouselItem key={img.src}>
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        className="rounded-2xl shadow-2xl w-full h-[500px] object-cover"
+                        loading="lazy"
+                      />
+                    </CarouselItem>
+                  ))}
+                </CarouselContent>
+              </Carousel>
               <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl max-w-xs">
                 <p className="font-semibold text-primary mb-1">Diplômé de l'EOP Paris</p>
                 <p className="text-sm text-muted-foreground">
@@ -305,7 +331,7 @@ const Home = () => {
               <img
                 src={aaronPhoto}
                 alt="Aaron Zitoun, ostéopathe diplômé D.O."
-                className="rounded-2xl w-[80%] h-auto"
+                className="rounded-2xl w-[80%] aspect-[4/5] object-cover object-top"
               />
             </div>
             <div className="space-y-6">
@@ -333,92 +359,6 @@ const Home = () => {
                 </Button>
               </Link>
             </div>
-          </div>
-        </div>
-      </section>
-
-       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary/5 via-background to-secondary/20 section-padding">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Tarifs
-              <span className="text-primary"> de votre consultation</span>
-            </h1>
-            <p className="text-xl text-muted-foreground">
-              Transparence totale sur les tarifs et les possibilités de prise en charge.
-            </p>
-            <p>
-              <Link
-                to="/tarifs"
-                className="mt-8 inline-flex items-center underline text-primary hover:text-primary/80 group"
-              >
-                Voir la prise en charge de votre mutuelle
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </Link>
-            </p>
-          </div>
-        </div>
-      </section>
-
-
-      {/* Tarifs Section */}
-      <section className="section-p bg-background">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8 mb-12">
-              <Card className="border-2 border-primary">
-                <CardContent className="p-8 text-center">
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
-                    <Euro className="h-8 w-8 text-primary" />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-2">Adulte</h3>
-                  <div className="text-5xl font-bold text-primary mb-4">65€</div>
-                  <p className="text-muted-foreground">
-                    Consultation complète de 45 minutes
-                  </p>
-                </CardContent>
-              </Card>
-
-              <Card className="border-2 border-accent">
-                <CardContent className="p-8 text-center">
-                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent/10 mb-6">
-                    <Euro className="h-8 w-8 text-accent" />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-2">Nourrisson / Enfant</h3>
-                  <div className="text-5xl font-bold text-accent mb-4">60€</div>
-                  <p className="text-muted-foreground">
-                    Consultation adaptée aux plus jeunes
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-
-            <Card className="bg-secondary/30 border-none">
-              <CardContent className="p-8">
-                <h3 className="font-semibold text-lg mb-4 flex items-center gap-2">
-                  <CreditCard className="h-5 w-5 text-primary" />
-                  Moyens de Paiement Acceptés
-                </h3>
-                <div className="grid sm:grid-cols-3 gap-4">
-                  <div className="flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-primary" />
-                    <span className="text-muted-foreground">Carte Bancaire</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-primary" />
-                    <span className="text-muted-foreground">Chèque</span>
-                  </div>
-                  <div className="flex items-center gap-3">
-                    <div className="h-2 w-2 rounded-full bg-primary" />
-                    <span className="text-muted-foreground">Espèces</span>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground mt-4 italic">
-                  Le règlement s'effectue à la fin de chaque séance. Une facture vous sera remise pour votre mutuelle.
-                </p>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </section>

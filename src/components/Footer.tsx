@@ -36,7 +36,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/tarifs" className="text-muted-foreground hover:text-primary transition-colors">
-                  Tarifs & Mutuelle
+                  Mutuelle
                 </Link>
               </li>
               <li>

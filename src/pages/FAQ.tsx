@@ -93,10 +93,6 @@ const FAQ = () => {
           a: "À la fin de chaque séance, je vous remets une facture nominative détaillée. Il vous suffit de la transmettre à votre mutuelle (par courrier, email ou via leur application) pour obtenir votre remboursement, selon les modalités prévues par votre contrat. Le délai de remboursement varie selon les mutuelles (de quelques jours à quelques semaines).",
         },
         {
-          q: "Combien coûte une séance ?",
-          a: "Une consultation adulte coûte 70€ et une consultation pour nourrisson ou enfant 65€. Ce tarif inclut l'anamnèse, l'examen clinique, le traitement et les conseils personnalisés. La durée de la consultation est d'environ 45 à 60 minutes.",
-        },
-        {
           q: "Puis-je annuler ou déplacer mon rendez-vous ?",
           a: "Oui, mais je vous demande de le faire au moins 24 heures à l'avance par téléphone ou via Doctolib. Cela me permet de proposer ce créneau à d'autres patients. En cas d'annulation tardive (moins de 24h) ou d'absence non justifiée, la séance pourra être facturée.",
         },
