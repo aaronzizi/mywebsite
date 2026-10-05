@@ -67,7 +67,7 @@ const Home = () => {
     },
     {
       icon: Heart,
-      title: "Femmes Enceintes",
+      title: "Femme enceinte",
       description: "Accompagnement pendant la grossesse",
       image: pregnantWoman,
       link: "/osteopathie",
@@ -167,9 +167,11 @@ const Home = () => {
                 <span className="text-primary">Ostéopathe D.O.</span>
                 <br />à Pantin
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground">
-                Votre partenaire pour soulager vos douleurs et retrouver un équilibre durable. Consultation sur
-                rendez-vous au cabinet ou à domicile.
+              <p className="text-lg md:text-xl font-medium">
+                Douleurs cervicales, lombaires, musculosquelettiques et accompagnement du sportif.
+              </p>
+              <p className="text-lg text-muted-foreground">
+                Une prise en charge personnalisée basée sur l’écoute, l’examen clinique et des techniques adaptées à votre situation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a href="https://www.doctolib.fr/osteopathe/pantin/aaron-zitoun" target="_blank" rel="noopener noreferrer">
@@ -476,8 +478,8 @@ const Home = () => {
                   <div>
                     <h3 className="font-semibold text-lg mb-2">Horaires</h3>
                     <div className="text-muted-foreground space-y-1">
-                      <p>Lundi, Mercredi et Jeudi</p>
-                      <p>9h00 - 19h30</p>
+                      <p>Lundi au jeudi : 9h00 - 19h30</p>
+                      <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
                       <p className="text-sm italic mt-2">Sur rendez-vous uniquement</p>
                     </div>
                   </div>

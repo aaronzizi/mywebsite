@@ -97,8 +97,8 @@ const Footer = () => {
                 <Clock className="h-4 w-4 mt-0.5 text-primary flex-shrink-0" />
                 <div className="text-muted-foreground">
                   <p className="font-medium text-foreground mb-2">Sur rendez-vous</p>
-                  <p>Lundi, Mercredi et Jeudi</p>
-                  <p>9h00 - 19h30</p>
+                  <p>Lundi au jeudi : 9h00 - 19h30</p>
+                  <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
                 </div>
               </div>
             </div>

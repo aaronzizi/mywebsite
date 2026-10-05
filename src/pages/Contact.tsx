@@ -91,8 +91,8 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-lg mb-2">Horaires</h3>
                         <div className="text-muted-foreground space-y-1">
-                          <p>Lundi, Mercredi et Jeudi</p>
-                          <p>9h00 - 19h30</p>
+                          <p>Lundi au jeudi : 9h00 - 19h30</p>
+                          <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
                           <p className="text-sm italic mt-2">Sur rendez-vous uniquement</p>
                         </div>
                       </div>
