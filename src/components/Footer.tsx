@@ -65,8 +65,8 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0" />
-                <a href="tel:0148458808" className="text-muted-foreground hover:text-primary transition-colors">
-                  01 48 45 88 08
+                <a href="tel:+33682607666" className="text-muted-foreground hover:text-primary transition-colors">
+                  06 82 60 76 66
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -97,8 +97,8 @@ const Footer = () => {
                 <Clock className="h-4 w-4 mt-0.5 text-primary flex-shrink-0" />
                 <div className="text-muted-foreground">
                   <p className="font-medium text-foreground mb-2">Sur rendez-vous</p>
-                  <p>Lundi au jeudi : 9h00 - 19h30</p>
-                  <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
+                  <p>En semaine : 9h00 - 19h30</p>
+                  <p>Dimanche : 9h30 - 14h00</p>
                 </div>
               </div>
             </div>

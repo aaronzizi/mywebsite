@@ -46,7 +46,7 @@ const Parcours = () => {
         <div className="container-custom">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div className="relative">
-              <img src={aaronPhoto} alt="Aaron Zitoun, ostéopathe diplômé D.O. à Pantin" className="rounded-2xl w-[80%] aspect-[4/5] object-cover object-top mx-auto" />
+              <img src={aaronPhoto} alt="Aaron Zitoun, ostéopathe diplômé D.O. à Pantin" className="rounded-2xl w-[80%] aspect-[3/4] object-cover object-[50%_80%] mx-auto" />
               
             </div>
             <div className="space-y-6">

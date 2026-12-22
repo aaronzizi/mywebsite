@@ -52,10 +52,10 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="flex items-center gap-3">
-            <a href="tel:0148458808" className="hidden sm:flex">
+            <a href="tel:+33682607666" className="hidden sm:flex">
               <Button variant="outline" size="sm" className="gap-2">
                 <Phone className="h-4 w-4" />
-                <span className="hidden md:inline">01 48 45 88 08</span>
+                <span className="hidden md:inline">06 82 60 76 66</span>
               </Button>
             </a>
             <a
@@ -100,10 +100,10 @@ const Header = () => {
                 {item.label}
               </Link>
             ))}
-            <a href="tel:0148458808" className="block sm:hidden">
+            <a href="tel:+33682607666" className="block sm:hidden">
               <Button variant="outline" size="sm" className="w-full gap-2 mt-4">
                 <Phone className="h-4 w-4" />
-                01 48 45 88 08
+                06 82 60 76 66
               </Button>
             </a>
           </nav>

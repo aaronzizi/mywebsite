@@ -217,7 +217,7 @@ const Tarifs = () => {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </Link>
-            <Link to="tel:0148458808">
+            <Link to="tel:+33682607666">
               <Button size="lg" variant="outline" className="w-full sm:w-auto bg-white/10 hover:bg-white/20 border-white text-white">
                 Contacter le cabinet
               </Button>

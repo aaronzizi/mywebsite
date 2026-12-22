@@ -12,7 +12,7 @@ const MentionsLegales = () => {
               <h2 className="text-2xl font-semibold text-foreground mb-4">Éditeur du site</h2>
               <p><strong>Aaron Zitoun - Ostéopathe D.O.</strong></p>
               <p>11 Rue Etienne Marcel, 93500 Pantin</p>
-              <p>Téléphone : 01 48 45 88 08</p>
+              <p>Téléphone : 06 82 60 76 66</p>
               <p>Email : aaronzitoun12@gmail.com</p>
             </section>
 

@@ -49,8 +49,8 @@ const Contact = () => {
                       <Phone className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
                       <div>
                         <h3 className="font-semibold text-lg mb-2">Téléphone</h3>
-                        <a href="tel:0148458808" className="text-primary hover:underline text-lg">
-                          01 48 45 88 08
+                        <a href="tel:+33682607666" className="text-primary hover:underline text-lg">
+                          06 82 60 76 66
                         </a>
                       </div>
                     </div>
@@ -91,8 +91,8 @@ const Contact = () => {
                       <div>
                         <h3 className="font-semibold text-lg mb-2">Horaires</h3>
                         <div className="text-muted-foreground space-y-1">
-                          <p>Lundi au jeudi : 9h00 - 19h30</p>
-                          <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
+                          <p>En semaine : 9h00 - 19h30</p>
+                          <p>Dimanche : 9h30 - 14h00</p>
                           <p className="text-sm italic mt-2">Sur rendez-vous uniquement</p>
                         </div>
                       </div>

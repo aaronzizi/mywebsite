@@ -6,12 +6,9 @@ import { useState, useEffect } from "react";
 import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 import heroCabinet from "@/assets/photo-cabinet.jpg";
-import cabinet2 from "@/assets/cabinet-2.jpg";
-import cabinet3 from "@/assets/cabinet-3.jpg";
-import cabinet4 from "@/assets/cabinet-4.jpg";
-import cabinet5 from "@/assets/cabinet-5.jpg";
-import cabinet6 from "@/assets/cabinet-6.jpg";
-import cabinet7 from "@/assets/cabinet-7.jpg";
+import cabinet10 from "@/assets/cabinet-10.jpg";
+import cabinet11 from "@/assets/cabinet-11.jpg";
+import cabinet12 from "@/assets/cabinet-12.jpg";
 import aaronPhoto from "@/assets/aaron-zitoun.jpg";
 import pregnantWoman from "@/assets/pregnant-woman.jpg";
 import baby from "@/assets/baby.jpg";
@@ -22,13 +19,9 @@ import googleLogo from "@/assets/logo-google.png";
 
 // Images du carrousel de l'accueil : ajouter les suivantes ici.
 const heroImages = [
-  { src: heroCabinet, alt: "Cabinet d'ostéopathie moderne et accueillant à Pantin" },
-  { src: cabinet2, alt: "Porte de la salle de soin d'Aaron Zitoun" },
-  { src: cabinet3, alt: "Salle de soin avec table de consultation et tableau coloré" },
-  { src: cabinet4, alt: "Bureau et table de consultation du cabinet" },
-  { src: cabinet5, alt: "Table de consultation du cabinet d'ostéopathie" },
-  { src: cabinet6, alt: "Bureau d'Aaron Zitoun avec modèle de colonne vertébrale" },
-  { src: cabinet7, alt: "Accueil du cabinet et porte de la salle de soin" },
+  { src: cabinet12, alt: "Salle d'attente lumineuse du cabinet d'ostéopathie à Pantin" },
+  { src: cabinet11, alt: "Table de consultation de la salle de soin" },
+  { src: cabinet10, alt: "Porte de la salle de soin d'Aaron Zitoun" },
 ];
 
 const Home = () => {
@@ -142,7 +135,7 @@ const Home = () => {
           name: "Aaron Zitoun – Ostéopathe D.O.",
           image: (import.meta.env.VITE_OG_IMAGE as string),
           url: (import.meta.env.VITE_SITE_URL as string),
-          telephone: "+33148458808",
+          telephone: "+33682607666",
           address: {
             "@type": "PostalAddress",
             streetAddress: "11 Rue Etienne Marcel",
@@ -180,9 +173,9 @@ const Home = () => {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </a>
-                <a href="tel:0148458808">
+                <a href="tel:+33682607666">
                   <Button size="lg" variant="outline" className="w-full sm:w-auto text-lg">
-                    Appeler le cabinet
+                    RDV à domicile
                   </Button>
                 </a>
               </div>
@@ -333,7 +326,7 @@ const Home = () => {
               <img
                 src={aaronPhoto}
                 alt="Aaron Zitoun, ostéopathe diplômé D.O."
-                className="rounded-2xl w-[80%] aspect-[4/5] object-cover object-top"
+                className="rounded-2xl w-[80%] aspect-[3/4] object-cover object-[50%_80%]"
               />
             </div>
             <div className="space-y-6">
@@ -471,15 +464,15 @@ const Home = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-lg mb-2">Téléphone</h3>
-                    <a href="tel:0148458808" className="text-primary hover:underline">
-                      01 48 45 88 08
+                    <a href="tel:+33682607666" className="text-primary hover:underline">
+                      06 82 60 76 66
                     </a>
                   </div>
                   <div>
                     <h3 className="font-semibold text-lg mb-2">Horaires</h3>
                     <div className="text-muted-foreground space-y-1">
-                      <p>Lundi au jeudi : 9h00 - 19h30</p>
-                      <p>Vendredi et dimanche : 9h00/9h30 - 15h00</p>
+                      <p>En semaine : 9h00 - 19h30</p>
+                      <p>Dimanche : 9h30 - 14h00</p>
                       <p className="text-sm italic mt-2">Sur rendez-vous uniquement</p>
                     </div>
                   </div>
@@ -522,13 +515,13 @@ const Home = () => {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </a>
-            <a href="tel:0148458808">
+            <a href="tel:+33682607666">
               <Button
                 size="lg"
                 variant="outline"
                 className="w-full sm:w-auto text-lg bg-white/10 hover:bg-white/20 border-white text-white"
               >
-                01 48 45 88 08
+                06 82 60 76 66
               </Button>
             </a>
           </div>
