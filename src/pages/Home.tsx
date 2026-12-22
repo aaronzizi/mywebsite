@@ -12,6 +12,9 @@ import aaronPhoto from "@/assets/aaron-zitoun.jpg";
 import pregnantWoman from "@/assets/pregnant-woman.jpg";
 import baby from "@/assets/baby.jpg";
 import athlete from "@/assets/athlete.jpg";
+import lombaire from "@/assets/douleur-lombaire.jpg";
+import cervicale from "@/assets/douleur-cervicale.jpg";
+import epaule from "@/assets/douleur-epaule.jpg";
 import Seo from "@/components/Seo";
 import googleLogo from "@/assets/logo-google.png";
 
@@ -75,18 +78,23 @@ const Home = () => {
     {
       icon: Activity,
       title: "Douleur lombaire",
+      image: lombaire,
       description: "Lombalgie, sciatique, blocages du bas du dos",
       link: "/osteopathie",
     },
     {
       icon: Bone,
       title: "Douleur cervicale",
+      image: cervicale,
+      position: "50% 40%",
       description: "Cervicalgie, torticolis, tensions de la nuque",
       link: "/osteopathie",
     },
     {
       icon: Hand,
       title: "Douleur d'épaule",
+      image: epaule,
+      position: "50% 30%",
       description: "Tendinites, raideurs, douleurs de l'épaule",
       link: "/osteopathie",
     },
@@ -225,16 +233,12 @@ const Home = () => {
                   <Link to={type.link}>
                     <Card className="group hover:shadow-lg transition-all duration-300 cursor-pointer overflow-hidden h-full">
                       <div className="relative h-48 overflow-hidden">
-                        {type.image ? (
-                          <img
-                            src={type.image}
-                            alt={type.title}
-                            style={{ objectPosition: type.position }}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
-                        ) : (
-                          <div className="w-full h-full bg-gradient-to-br from-primary to-primary/70" />
-                        )}
+                        <img
+                          src={type.image}
+                          alt={type.title}
+                          style={{ objectPosition: type.position }}
+                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                         <div className="absolute bottom-4 left-4">
                           <type.icon className="h-8 w-8 text-white" />
