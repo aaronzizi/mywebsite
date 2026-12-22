@@ -1,11 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowRight, Baby, Heart, Users, Dumbbell, Clock, Star } from "lucide-react";
+import { ArrowRight, Baby, Heart, Dumbbell, Star, Euro, CreditCard, Activity, Bone, Hand } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { Carousel, CarouselContent, CarouselItem, CarouselApi } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
-import heroCabinet from "@/assets/photo-cabinet.jpg";
 import cabinet10 from "@/assets/cabinet-10.jpg";
 import cabinet11 from "@/assets/cabinet-11.jpg";
 import cabinet12 from "@/assets/cabinet-12.jpg";
@@ -13,7 +12,6 @@ import aaronPhoto from "@/assets/aaron-zitoun.jpg";
 import pregnantWoman from "@/assets/pregnant-woman.jpg";
 import baby from "@/assets/baby.jpg";
 import athlete from "@/assets/athlete.jpg";
-import senior from "@/assets/senior.jpg";
 import Seo from "@/components/Seo";
 import googleLogo from "@/assets/logo-google.png";
 
@@ -63,6 +61,7 @@ const Home = () => {
       title: "Femme enceinte",
       description: "Accompagnement pendant la grossesse",
       image: pregnantWoman,
+      position: "50% 5%",
       link: "/osteopathie",
     },
     {
@@ -70,25 +69,28 @@ const Home = () => {
       title: "Sportifs",
       description: "Performance et prévention des blessures",
       image: athlete,
+      position: "50% 5%",
       link: "/osteopathie",
     },
     {
-      icon: Users,
-      title: "Adultes",
-      description: "Soulagement des douleurs du quotidien",
-      image: heroCabinet,
+      icon: Activity,
+      title: "Douleur lombaire",
+      description: "Lombalgie, sciatique, blocages du bas du dos",
       link: "/osteopathie",
     },
     {
-      icon: Clock,
-      title: "Seniors",
-      description: "Maintien de la mobilité et de l'autonomie",
-      image: senior,
+      icon: Bone,
+      title: "Douleur cervicale",
+      description: "Cervicalgie, torticolis, tensions de la nuque",
+      link: "/osteopathie",
+    },
+    {
+      icon: Hand,
+      title: "Douleur d'épaule",
+      description: "Tendinites, raideurs, douleurs de l'épaule",
       link: "/osteopathie",
     },
   ];
-
-  const mobilePatientTypes = patientTypes.slice(0, 3);
 
   const testimonials = [
     {
@@ -220,89 +222,57 @@ const Home = () => {
             </p>
           </div>
 
-          {/* Mobile Carousel */}
-          <div className="md:hidden">
-            <Carousel
-              setApi={setApi}
-              opts={{
-                align: "start",
-                loop: true,
-              }}
-              plugins={[
-                Autoplay({
-                  delay: 3000,
-                }),
-              ]}
-              className="w-full"
-            >
-              <CarouselContent>
-                {mobilePatientTypes.map((type, index) => (
-                  <CarouselItem key={index}>
-                    <Link to={type.link}>
-                      <Card className="group hover:shadow-lg transition-all duration-300 cursor-pointer overflow-hidden h-full">
-                        <div className="relative h-48 overflow-hidden">
+          <Carousel
+            setApi={setApi}
+            opts={{ align: "start", loop: true }}
+            plugins={[Autoplay({ delay: 3000 })]}
+            className="w-full"
+          >
+            <CarouselContent>
+              {patientTypes.map((type, index) => (
+                <CarouselItem key={index} className="basis-full md:basis-1/3">
+                  <Link to={type.link}>
+                    <Card className="group hover:shadow-lg transition-all duration-300 cursor-pointer overflow-hidden h-full">
+                      <div className="relative h-48 overflow-hidden">
+                        {type.image ? (
                           <img
                             src={type.image}
                             alt={type.title}
+                            style={{ objectPosition: type.position }}
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                          <div className="absolute bottom-4 left-4">
-                            <type.icon className="h-8 w-8 text-white" />
-                          </div>
+                        ) : (
+                          <div className="w-full h-full bg-gradient-to-br from-primary to-primary/70" />
+                        )}
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                        <div className="absolute bottom-4 left-4">
+                          <type.icon className="h-8 w-8 text-white" />
                         </div>
-                        <CardContent className="p-6">
-                          <h3 className="text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
-                            {type.title}
-                          </h3>
-                          <p className="text-muted-foreground">{type.description}</p>
-                        </CardContent>
-                      </Card>
-                    </Link>
-                  </CarouselItem>
-                ))}
-              </CarouselContent>
-            </Carousel>
-
-            {/* Pagination Dots */}
-            <div className="flex justify-center gap-2 mt-4">
-              {mobilePatientTypes.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => api?.scrollTo(index)}
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    current === index ? "w-8 bg-primary" : "w-2 bg-muted-foreground/30"
-                  }`}
-                  aria-label={`Aller à la slide ${index + 1}`}
-                />
+                      </div>
+                      <CardContent className="p-6">
+                        <h3 className="text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
+                          {type.title}
+                        </h3>
+                        <p className="text-muted-foreground">{type.description}</p>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                </CarouselItem>
               ))}
-            </div>
-          </div>
+            </CarouselContent>
+          </Carousel>
 
-          {/* Desktop Grid */}
-          <div className="hidden md:grid md:grid-cols-3 gap-6">
-            {patientTypes.slice(0, 3).map((type, index) => (
-              <Link key={index} to={type.link}>
-                <Card className="group hover:shadow-lg transition-all duration-300 cursor-pointer overflow-hidden h-full">
-                  <div className="relative h-48 overflow-hidden">
-                    <img
-                      src={type.image}
-                      alt={type.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                    <div className="absolute bottom-4 left-4">
-                      <type.icon className="h-8 w-8 text-white" />
-                    </div>
-                  </div>
-                  <CardContent className="p-6">
-                    <h3 className="text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
-                      {type.title}
-                    </h3>
-                    <p className="text-muted-foreground">{type.description}</p>
-                  </CardContent>
-                </Card>
-              </Link>
+          {/* Pagination Dots */}
+          <div className="flex justify-center gap-2 mt-4">
+            {patientTypes.map((_, index) => (
+              <button
+                key={index}
+                onClick={() => api?.scrollTo(index)}
+                className={`h-2 rounded-full transition-all duration-300 ${
+                  current === index ? "w-8 bg-primary" : "w-2 bg-muted-foreground/30"
+                }`}
+                aria-label={`Aller à la slide ${index + 1}`}
+              />
             ))}
           </div>
 
@@ -350,6 +320,62 @@ const Home = () => {
               <Link to="/parcours">
                 <Button size="lg" variant="outline" className="group mt-8">
                   En savoir plus
+                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Prix Section */}
+      <section className="section-padding bg-background">
+        <div className="container-custom">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">Tarif de la consultation</h2>
+            <div className="grid md:grid-cols-2 gap-8">
+              <Card className="border-2 border-primary">
+                <CardContent className="p-8 text-center">
+                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 mb-6">
+                    <Euro className="h-8 w-8 text-primary" />
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2">En semaine</h3>
+                  <div className="text-5xl font-bold text-primary">70€</div>
+                </CardContent>
+              </Card>
+              <Card className="border-2 border-accent">
+                <CardContent className="p-8 text-center">
+                  <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-accent/10 mb-6">
+                    <Euro className="h-8 w-8 text-accent" />
+                  </div>
+                  <h3 className="text-2xl font-bold mb-2">Dimanche et jours fériés</h3>
+                  <div className="text-5xl font-bold text-accent">80€</div>
+                </CardContent>
+              </Card>
+            </div>
+            <Card className="bg-secondary/30 border-none mt-8">
+              <CardContent className="p-8">
+                <h3 className="font-semibold text-lg mb-4 flex items-center gap-2">
+                  <CreditCard className="h-5 w-5 text-primary" />
+                  Moyens de Paiement Acceptés
+                </h3>
+                <div className="grid sm:grid-cols-3 gap-4">
+                  {["Carte Bancaire", "Chèque", "Espèces"].map((m) => (
+                    <div key={m} className="flex items-center gap-3">
+                      <div className="h-2 w-2 rounded-full bg-primary" />
+                      <span className="text-muted-foreground">{m}</span>
+                    </div>
+                  ))}
+                </div>
+                <p className="text-sm text-muted-foreground mt-4 italic">
+                  Le règlement s'effectue à la fin de chaque séance. Une facture vous sera remise pour votre mutuelle.
+                </p>
+              </CardContent>
+            </Card>
+            <div className="flex justify-center mt-8">
+              <Link to="/tarifs">
+                <Button size="lg" variant="outline" className="group">
+                  Remboursement mutuelle
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </Link>
