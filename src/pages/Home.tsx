@@ -94,36 +94,27 @@ const Home = () => {
 
   const testimonials = [
     {
-      text: "Aaron est un ostéopathe exceptionnel. Ses mains expertes ont soulagé mes douleurs de dos chroniques en quelques séances. Je recommande vivement !",
-      author: "Marie L.",
-      location: "Pantin",
+      text: "Cela faisait longtemps que mes douleurs au niveau des omoplates revenaient régulièrement. Après ma consultation, je n’ai plus aucune douleur ! Ostéopathe à l’écoute, professionnel et efficace. Je recommande vivement, vous pouvez y aller les yeux fermés ! 😊",
+      author: "Levana Aflalou",
     },
     {
-      text: "Un grand merci à Mr.Zitoun pour son professionnalisme et sa compétence. La prise de rendez-vous a été très rapide, et son suivi m’a vraiment soulagé : mon mal de dos, qui me causait énormément de migraines, a nettement diminué. Je le recommande vivement et je n’hésiterai pas à y retourner.",
-      author: "Noa B.",
-      location: "Le Pré-Saint-Gervais",
+      text: "La séance c’est super bien passer, le fait qu’il se déplace à domicile aussi est un vrai plus !",
+      author: "Warren Cius",
     },
     {
-      text: "Ostéopathe qui a pris soin de moi et honnêtement c’était une très bonne séance il était très compréhensif, et il a fait disparaître mes douleurs installées depuis plusieurs mois.",
-      author: "Nathan",
-      location: "Les Lilas",
+      text: "Mr Zitoun est un incroyable praticien et a réussi là où nombre de ses confrères ont échoués. Diagnostique rapide et précis, explication claires et des qualités d’écoute indiscutable transforment chaque séance en un moment très apprécié et aboutissant en un soulagement et une récupération de mobilité instantanée. Je recommande Mr Zitoun ++++",
+      author: "DanyDanGarfield",
     },
     {
-      text: "Un praticien super efficace, tout ce qu’on attend d’un ostéo. Je recommande !",
-      author: "Axel B.",
-      location: "Pantin",
+      text: "Super ostéopathe!!!! J'avais un mal de dos depuis 2 mois qui ne passait pas malgré des séances de kiné. Dès la première séance, la douleur s'est estompée et a complètement disparu dès la 2 ème séance. Je recommande vraiment !!!",
+      author: "Raphil AI",
     },
     {
-      text: "J'ai adoré M. Zitoun ! Il était attentionné et professionnel ! Je venais de Londres et je me suis retrouvé avec un torticolis dû à une surcharge de travail ! M. Zitoun, grâce à ses mains magiques, a résolu mon problème avec le sourire en prime.",
-      author: "Muriel",
-      location: "Romainville",
-    },
-    {
-      text: "Je suis très reconnaissante de ce praticien doté d’une approche bienveillante et d’une qualité d’écoute. J’ai surtout apprécié de ressortir en pouvant marcher normalement. Merci monsieur.",
-      author: "Gigette K.",
-      location: "Bagnolet",
+      text: "Aaron a vraiment des mains magiques ! Je suis venu pour de grosses douleurs lombaires et il a réussi à me soulager en une séance. En plus d’être très compétent, il est à l’écoute, prend le temps d’expliquer ce qu’il fait et met tout de suite en confiance. On sent qu’il aime son métier et ça fait toute la différence. Je le recommande à 100 %, vous pouvez y aller les yeux fermés. Merci encore Aaron !",
+      author: "David",
     },
   ];
+
 
   return (
     <div className="min-h-screen">
@@ -419,7 +410,7 @@ const Home = () => {
                       <p className="text-muted-foreground italic mb-6 text-lg flex-grow">"{testimonial.text}"</p>
                       <div className="border-t pt-4">
                         <p className="font-semibold">{testimonial.author}</p>
-                        <p className="text-sm text-muted-foreground">{testimonial.location}</p>
+                        <p className="text-sm text-muted-foreground">Avis Google</p>
                       </div>
                     </CardContent>
                   </Card>
@@ -456,7 +447,7 @@ const Home = () => {
                   <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
                 ))}
               </div>
-              <span className="ml-2 text-sm text-muted-foreground">5,0 sur 5</span>
+              <span className="ml-2 text-sm text-muted-foreground">5,0 sur 5 · 76 avis</span>
             </div>
             <a
               href="https://www.google.com/search?q=aaron+zitoun+osteopathe+pantin+avis"
